@@ -1,7 +1,7 @@
 // Atualize estes números quando houver novas doações e publique novamente na Vercel.
 window.CAMPANHA = {
-  total: 1390,
-  internas: 17,
+  total: 1420,
+  internas: 18,
   externas: 10,
   integrantes: 47,
   chavePix: "79.127.312/0001-10",
