@@ -2,7 +2,7 @@
 window.CAMPANHA = {
   total: 1390,
   internas: 17,
-  externas: 9,
+  externas: 10,
   integrantes: 47,
   chavePix: "79.127.312/0001-10",
   instituicao: "Lar Escola da Criança de Maringá",
