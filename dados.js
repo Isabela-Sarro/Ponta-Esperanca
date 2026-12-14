@@ -6,5 +6,5 @@ window.CAMPANHA = {
   integrantes: 47,
   chavePix: "79.127.312/0001-10",
   instituicao: "Lar Escola da Criança de Maringá",
-  campanha: "Ponteiros do Amor 2026"
+  campanha: "Ponta Esperança"
 };
