@@ -1,6 +1,6 @@
 // Atualize estes números quando houver novas doações e publique novamente na Vercel.
 window.CAMPANHA = {
-  total: 1370,
+  total: 1390,
   internas: 17,
   externas: 9,
   integrantes: 47,
