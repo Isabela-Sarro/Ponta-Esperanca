@@ -1,8 +1,8 @@
 // Atualize estes números quando houver novas doações e publique novamente na Vercel.
 window.CAMPANHA = {
-  total: 1665,
-  internas: 22,
-  externas: 12,
+  total: 2096,
+  internas: 26,
+  externas: 17,
   integrantes: 47,
   chavePix: "79.127.312/0001-10",
   instituicao: "Lar Escola da Criança de Maringá",
