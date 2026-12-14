@@ -77,17 +77,17 @@ footer{text-align:center;padding:24px 0 38px;color:#78908a;font-size:12px}
     <div class="hero-side"><div><strong id="doacoes">26</strong><span>doações recebidas</span></div><div style="font-size:32px" aria-hidden="true">💚</div></div>
   </section>
   <section class="cards">
-    <div class="card"><div class="label">Doações internas</div><div class="value" id="internas">22</div><div class="hint">Contribuições da equipe</div></div>
-    <div class="card"><div class="label">Doações externas</div><div class="value" id="externas">12</div><div class="hint">Apoio de fora da equipe</div></div>
+    <div class="card"><div class="label">Doações internas</div><div class="value" id="internas">26</div><div class="hint">Contribuições da equipe</div></div>
+    <div class="card"><div class="label">Doações externas</div><div class="value" id="externas">17</div><div class="hint">Apoio de fora da equipe</div></div>
     <div class="card"><div class="label">Integrantes do grupo</div><div class="value" id="integrantes">47</div><div class="hint">Pessoas mobilizadas pela campanha</div></div>
     <div class="card"><div class="label">Origem interna</div><div class="value" id="percentual">65,4%</div><div class="hint">Parte das doações recebidas</div></div>
   </section>
   <section class="lower">
     <div class="panel">
       <h2>Uma corrente de solidariedade</h2><p class="sub">Veja como as contribuições estão distribuídas.</p>
-      <div class="barrow"><span>Internas</span><div class="track"><div class="fill internal" id="barraInterna"></div></div><b id="numInternas">17</b></div>
-      <div class="barrow"><span>Externas</span><div class="track"><div class="fill external" id="barraExterna"></div></div><b id="numExternas">9</b></div>
-      <div class="participation"><div class="ring"><b id="anelPercentual">36%</b></div><div><strong>Você também pode fazer parte!</strong><span>17 das 26 doações vieram de dentro da equipe. Toda doação, de qualquer valor, ajuda a transformar vidas.</span></div></div>
+      <div class="barrow"><span>Internas</span><div class="track"><div class="fill internal" id="barraInterna"></div></div><b id="numInternas">26</b></div>
+      <div class="barrow"><span>Externas</span><div class="track"><div class="fill external" id="barraExterna"></div></div><b id="numExternas">17</b></div>
+      <div class="participation"><div class="ring"><b id="anelPercentual">36%</b></div><div><strong>Você também pode fazer parte!</strong><span>26 das 43 doações vieram de dentro da equipe. Toda doação, de qualquer valor, ajuda a transformar vidas.</span></div></div>
     </div>
     <div class="panel">
       <h2>Faça sua doação via PIX</h2><p class="sub">Aponte a câmera do celular para o QR Code ou copie a chave PIX.</p>
@@ -102,7 +102,7 @@ footer{text-align:center;padding:24px 0 38px;color:#78908a;font-size:12px}
 <script>
 const d=window.CAMPANHA||{};
 const money=v=>Number(v||0).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
-const total=Number(d.total||1665), internas=Number(d.internas||17), externas=Number(d.externas||9), integrantes=Number(d.integrantes||47);
+const total=Number(d.total||2096), internas=Number(d.internas||17), externas=Number(d.externas||9), integrantes=Number(d.integrantes||47);
 const doacoes=internas+externas, pct=doacoes?internas/doacoes*100:0, origem=pct;
 document.getElementById('total').textContent=money(total);
 document.getElementById('doacoes').textContent=doacoes;
