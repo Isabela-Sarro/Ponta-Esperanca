@@ -78,7 +78,7 @@ footer{text-align:center;padding:24px 0 38px;color:#78908a;font-size:12px}
   </section>
   <section class="cards">
     <div class="card"><div class="label">Doações internas</div><div class="value" id="internas">26</div><div class="hint">Contribuições da equipe</div></div>
-    <div class="card"><div class="label">Doações externas</div><div class="value" id="externas">17</div><div class="hint">Apoio de fora da equipe</div></div>
+    <div class="card"><div class="label">Doações externas</div><div class="value" id="externas">20</div><div class="hint">Apoio de fora da equipe</div></div>
     <div class="card"><div class="label">Integrantes do grupo</div><div class="value" id="integrantes">47</div><div class="hint">Pessoas mobilizadas pela campanha</div></div>
     <div class="card"><div class="label">Origem interna</div><div class="value" id="percentual">65,4%</div><div class="hint">Parte das doações recebidas</div></div>
   </section>
@@ -102,7 +102,7 @@ footer{text-align:center;padding:24px 0 38px;color:#78908a;font-size:12px}
 <script>
 const d=window.CAMPANHA||{};
 const money=v=>Number(v||0).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
-const total=Number(d.total||2096), internas=Number(d.internas||17), externas=Number(d.externas||9), integrantes=Number(d.integrantes||47);
+const total=Number(d.total||2166), internas=Number(d.internas||26), externas=Number(d.externas||20), integrantes=Number(d.integrantes||47);
 const doacoes=internas+externas, pct=doacoes?internas/doacoes*100:0, origem=pct;
 document.getElementById('total').textContent=money(total);
 document.getElementById('doacoes').textContent=doacoes;
